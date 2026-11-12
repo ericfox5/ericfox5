@@ -1,0 +1,112 @@
+<h1 align="center">Eric Fox</h1>
+
+<p align="center"><b>Just a dude who ships.</b><br>
+Game mods, scrapers and small web projects. Most of what's here started as "this old game should still work."</p>
+
+<p align="center">
+  <a href="https://www.eric-fox.com"><img alt="eric-fox.com" src="https://img.shields.io/badge/eric--fox.com-0b62c4?style=for-the-badge"></a>
+  <a href="https://fcs-mod.online"><img alt="fcs-mod.online" src="https://img.shields.io/badge/fcs--mod.online-145a33?style=for-the-badge"></a>
+  <a href="https://www.foxbros.xyz"><img alt="Fox Bros Interactive" src="https://img.shields.io/badge/Fox_Bros_Interactive-e8590c?style=for-the-badge"></a>
+  <a href="https://apify.com/ericfox"><img alt="Apify" src="https://img.shields.io/badge/Apify-ericfox-1f8b4c?style=for-the-badge&logo=apify&logoColor=white"></a>
+</p>
+
+## Projects
+
+<table>
+  <tr>
+    <th width="42%">Project</th>
+    <th>Quick overview</th>
+  </tr>
+
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/ericfox5/fcs-mod-companion"><img src="assets/fcs-mod-companion.jpg" width="300" alt="A league page on fcs-mod.online: news story, scores and dynasty members"></a><br>
+      <a href="https://github.com/ericfox5/fcs-mod-companion"><b>fcs-mod-companion</b></a><br>
+      <img src="assets/lang-fcs-mod-companion.svg" width="300" alt="TypeScript 62.8%, JavaScript 21.1%, HTML 7.0%">
+    </td>
+    <td valign="top">
+      <b>NCAA Football 14 Online Dynasty, working again.</b> One league member runs a small server on their PC that
+      stands in for EA's old online service, and everyone connects from RPCS3 with the FCS mod. The league site at
+      <a href="https://fcs-mod.online">fcs-mod.online</a> follows along with scores, standings, rosters, stats,
+      recruiting and news, and has its own play-by-play game sim. Fan project, not affiliated with EA.<br><br>
+      <a href="https://github.com/ericfox5/fcs-mod-companion/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/fcs-mod-companion?label=release&color=145a33"></a>
+      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/fcs-mod-companion?color=145a33">
+      <img alt="Stars" src="https://img.shields.io/github/stars/ericfox5/fcs-mod-companion?style=flat&color=145a33">
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/ericfox5/CP-Chilled-DS-Patch"><img src="assets/cp-chilled-ds-patch.png" width="200" alt="Club Penguin Chilled logo"></a><br>
+      <a href="https://github.com/ericfox5/CP-Chilled-DS-Patch"><b>CP-Chilled-DS-Patch</b></a><br>
+      <img src="assets/lang-CP-Chilled-DS-Patch.svg" width="300" alt="Python 94.0%, PowerShell 6.0%">
+    </td>
+    <td valign="top">
+      <b>Club Penguin: Elite Penguin Force (DS, 2008) back online.</b> The game's Wi-Fi features talked to servers
+      that shut down years ago. This patch points them at <a href="https://cpchilled.com">CP Chilled</a>, so you can
+      upload the coins and clothes you earn on the DS to your penguin, take the online poll and download the
+      newsletter. It's a patch for your own cartridge dump; the game itself is not included.<br><br>
+      <a href="https://github.com/ericfox5/CP-Chilled-DS-Patch/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/CP-Chilled-DS-Patch?label=release&color=1c8fd6"></a>
+      <img alt="Stars" src="https://img.shields.io/github/stars/ericfox5/CP-Chilled-DS-Patch?style=flat&color=1c8fd6">
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/ericfox5/nr2003-controller-revamp"><b>nr2003-controller-revamp</b></a><br>
+      <img src="assets/lang-nr2003-controller-revamp.svg" width="300" alt="PowerShell 56.7%, Inno Setup 40.1%, Batchfile 3.3%">
+    </td>
+    <td valign="top">
+      <b>Modern controller feel for NASCAR Racing 2003.</b> A smooth analog free-look camera, rumble when you
+      hit something or get loose, and controller buttons mapped to menu and pit keys. It also fixes two championship
+      quirks: a driver can't be drawn into one race twice, and a driver's paint schemes share one standings line. One
+      installer, and <code>NR2003.exe</code> is never modified.<br><br>
+      <a href="https://github.com/ericfox5/nr2003-controller-revamp/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/nr2003-controller-revamp?label=release&color=c8102e"></a>
+      <a href="https://github.com/ericfox5/nr2003-controller-revamp/releases/latest"><img alt="Installer downloads" src="https://img.shields.io/github/downloads/ericfox5/nr2003-controller-revamp/total?label=installer%20downloads&color=c8102e"></a>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/ericfox5/college-football-roster-scraper-apify"><b>college-football-roster-scraper-apify</b></a><br>
+      <img src="assets/lang-college-football-roster-scraper-apify.svg" width="300" alt="JavaScript 99.8%, Dockerfile 0.2%">
+    </td>
+    <td valign="top">
+      <b>College football rosters as clean data.</b> An Apify Actor that reads public team roster pages and returns
+      one tidy row per player: name, number, position, height, weight, class, hometown and headshot. It knows the
+      common athletics-site layouts (Sidearm old and new, Presto, plain tables and cards) and reports what it could
+      not read instead of quietly returning nothing. Built for the 2026 FCS roster in the project above.<br><br>
+      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/college-football-roster-scraper-apify?color=1f8b4c">
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/ericfox5/eric-fox-site"><img src="assets/eric-fox-site.jpg" width="300" alt="The portfolio's opening screen: a rocket among the planets under the name Eric Fox"></a><br>
+      <a href="https://github.com/ericfox5/eric-fox-site"><b>eric-fox-site</b></a><br>
+      <img src="assets/lang-eric-fox-site.svg" width="300" alt="TypeScript 98.4%, CSS 1.2%, JavaScript 0.4%">
+    </td>
+    <td valign="top">
+      <b>A portfolio you fly through.</b> Scrolling pilots a rocket from the launchpad past Earth (about), a space
+      station (work), a corridor of skill cards and a ringed planet with projects in orbit, and ends at the Sun
+      (contact). Built with Next.js and three.js, using real planet textures and NASA's ISS model.<br><br>
+      <img alt="Next.js 16" src="https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white">
+      <img alt="three.js" src="https://img.shields.io/badge/three.js-r185-000000?logo=threedotjs&logoColor=white">
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/ericfox5/logo-vectorization-restoration"><b>logo-vectorization-restoration</b></a>
+    </td>
+    <td valign="top">
+      <b>A Claude Skill for rescuing bad logo files.</b> It explains how designers turn a pixelated, grainy or
+      low-resolution logo into a clean SVG: cleanup, colour matching, tracing, rebuilding the curves and lettering,
+      and checking the export.<br><br>
+      <img alt="MIT licence" src="https://img.shields.io/github/license/ericfox5/logo-vectorization-restoration?color=6f42c1">
+    </td>
+  </tr>
+</table>
+
+<sub>Screenshots are of the projects themselves. Language bars are drawn from GitHub's language counts for each repo
+(<code>node tools/langbars.mjs</code> refreshes them); the badges are live.</sub>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="38" viewBox="0 0 330 38" role="img" aria-label="TypeScript 98.4%, CSS 1.2%, JavaScript 0.4%">
+<clipPath id="r"><rect x="0" y="2" width="330" height="10" rx="5"/></clipPath>
+<g clip-path="url(#r)"><rect x="0.0" y="2" width="320.2" height="10" fill="#3178c6"><title>TypeScript 98.4%</title></rect><rect x="322.2" y="2" width="3.9" height="10" fill="#663399"><title>CSS 1.2%</title></rect><rect x="328.0" y="2" width="2.0" height="10" fill="#f1e05a"><title>JavaScript 0.4%</title></rect></g>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#8b949e"><circle cx="4" cy="27" r="4" fill="#3178c6"/><text x="12" y="31">TypeScript 98.4%</text><circle cx="120.4" cy="27" r="4" fill="#663399"/><text x="128.4" y="31">CSS 1.2%</text><circle cx="189.60000000000002" cy="27" r="4" fill="#f1e05a"/><text x="197.60000000000002" y="31">JavaScript 0.4%</text></g>
+</svg>
