@@ -82,21 +82,6 @@ Game mods, scrapers and small web projects. Most of what's here started as "this
 
   <tr>
     <td align="center" valign="top">
-      <a href="https://github.com/ericfox5/eric-fox-site"><img src="assets/eric-fox-site.jpg" width="300" alt="The portfolio's opening screen: a rocket among the planets under the name Eric Fox"></a><br>
-      <a href="https://github.com/ericfox5/eric-fox-site"><b>eric-fox-site</b></a><br>
-      <img src="assets/lang-eric-fox-site.svg" width="300" alt="TypeScript 98.4%, CSS 1.2%, JavaScript 0.4%">
-    </td>
-    <td valign="top">
-      <b>A portfolio you fly through.</b> Scrolling pilots a rocket from the launchpad past Earth (about), a space
-      station (work), a corridor of skill cards and a ringed planet with projects in orbit, and ends at the Sun
-      (contact). Built with Next.js and three.js, using real planet textures and NASA's ISS model.<br><br>
-      <img alt="Next.js 16" src="https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white">
-      <img alt="three.js" src="https://img.shields.io/badge/three.js-r185-000000?logo=threedotjs&logoColor=white">
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center" valign="top">
       <a href="https://github.com/ericfox5/logo-vectorization-restoration"><b>logo-vectorization-restoration</b></a>
     </td>
     <td valign="top">
@@ -108,5 +93,5 @@ Game mods, scrapers and small web projects. Most of what's here started as "this
   </tr>
 </table>
 
-<sub>Screenshots are of the projects themselves. Language bars are drawn from GitHub's language counts for each repo
+<sub>The screenshot and logo come from the projects' own repos. Language bars are drawn from GitHub's language counts for each repo
 (<code>node tools/langbars.mjs</code> refreshes them); the badges are live.</sub>
