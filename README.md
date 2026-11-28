@@ -53,7 +53,7 @@ Game mods, scrapers and small web projects. Most of what's here started as "this
 
   <tr>
     <td align="center" valign="top">
-      <a href="https://github.com/ericfox5/madden25-ps3-draft-patch"><img src="assets/madden25-ps3-draft-patch.jpg" width="300" alt="Connected Franchise in Madden NFL 25 on RPCS3"></a><br>
+      <a href="https://github.com/ericfox5/madden25-ps3-draft-patch"><img src="assets/madden25-ps3-draft-patch.jpg" width="300" alt="Madden NFL 25 draft board: Eli Gillman, HB, Montana, with his headshot"></a><br>
       <a href="https://github.com/ericfox5/madden25-ps3-draft-patch"><b>madden25-ps3-draft-patch</b></a><br>
       <img src="assets/lang-madden25-ps3-draft-patch.svg" width="300" alt="TypeScript 97.9%, JavaScript 2.1%">
     </td>
