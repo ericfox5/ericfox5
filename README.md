@@ -37,6 +37,38 @@ Game mods, scrapers and small web projects. Most of what's here started as "this
 
   <tr>
     <td align="center" valign="top">
+      <a href="https://github.com/ericfox5/madden-25-ps3-UFL-mod"><img src="assets/madden-25-ps3-ufl-mod.jpg" width="300" alt="Orlando Storm and Louisville Kings players on the field in UFL Football"></a><br>
+      <a href="https://github.com/ericfox5/madden-25-ps3-UFL-mod"><b>madden-25-ps3-UFL-mod</b></a><br>
+      <img src="assets/lang-madden-25-ps3-UFL-mod.svg" width="300" alt="Python 100.0%">
+    </td>
+    <td valign="top">
+      <b>Madden NFL 25 turned into UFL Football.</b> One installer copies your own Madden 25 (PS3) and rebuilds the
+      copy as a separate game in RPCS3 with the eight 2026 UFL teams: names, logos, 3D team-select logos, uniforms,
+      fields, scorebug colors and 2026 rosters, plus an 8-team franchise and a UFL punt rule for the CPU. Everything
+      is generated from your own game files, and your Madden install is not changed.<br><br>
+      <a href="https://github.com/ericfox5/madden-25-ps3-UFL-mod/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/madden-25-ps3-UFL-mod?label=release&color=0c2340"></a>
+      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/madden-25-ps3-UFL-mod?color=0c2340">
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/ericfox5/madden25-ps3-draft-patch"><img src="assets/madden25-ps3-draft-patch.jpg" width="300" alt="Connected Franchise in Madden NFL 25 on RPCS3"></a><br>
+      <a href="https://github.com/ericfox5/madden25-ps3-draft-patch"><b>madden25-ps3-draft-patch</b></a><br>
+      <img src="assets/lang-madden25-ps3-draft-patch.svg" width="300" alt="TypeScript 97.9%, JavaScript 2.1%">
+    </td>
+    <td valign="top">
+      <b>Bigger, real draft classes for Madden NFL 25.</b> Imports up to 750 NCAA Football 14 draft prospects into
+      Connected Franchise instead of 300, each with his real college (FCS and small schools included), keeps twice
+      as many free agents, and can add current ESPN headshots as player portraits. Comes with a ready-made 2026
+      class built from the FCS mod.<br><br>
+      <a href="https://github.com/ericfox5/madden25-ps3-draft-patch/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/madden25-ps3-draft-patch?label=release&color=1f6feb"></a>
+      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/madden25-ps3-draft-patch?color=1f6feb">
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" valign="top">
       <a href="https://github.com/ericfox5/CP-Chilled-DS-Patch"><img src="assets/cp-chilled-ds-patch.png" width="200" alt="Club Penguin Chilled logo"></a><br>
       <a href="https://github.com/ericfox5/CP-Chilled-DS-Patch"><b>CP-Chilled-DS-Patch</b></a><br>
       <img src="assets/lang-CP-Chilled-DS-Patch.svg" width="300" alt="Python 94.0%, PowerShell 6.0%">
@@ -93,5 +125,5 @@ Game mods, scrapers and small web projects. Most of what's here started as "this
   </tr>
 </table>
 
-<sub>The screenshot and logo come from the projects' own repos. Language bars are drawn from GitHub's language counts for each repo
+<sub>The screenshots and logo come from the projects' own repos. Language bars are drawn from GitHub's language counts for each repo
 (<code>node tools/langbars.mjs</code> refreshes them); the badges are live.</sub>

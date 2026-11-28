@@ -4,7 +4,7 @@ import { execFileSync } from 'node:child_process';
 import { writeFileSync, mkdirSync } from 'node:fs';
 
 const OWNER = 'ericfox5';
-const REPOS = ['fcs-mod-companion', 'CP-Chilled-DS-Patch', 'nr2003-controller-revamp', 'college-football-roster-scraper-apify'];
+const REPOS = ['fcs-mod-companion', 'madden-25-ps3-UFL-mod', 'madden25-ps3-draft-patch', 'CP-Chilled-DS-Patch', 'nr2003-controller-revamp', 'college-football-roster-scraper-apify'];
 // GitHub's colours for these languages (github-linguist languages.yml)
 const COLOUR = { TypeScript: '#3178c6', JavaScript: '#f1e05a', HTML: '#e34c26', CSS: '#663399', Python: '#3572A5', PowerShell: '#012456', Batchfile: '#C1F12E', Dockerfile: '#384d54', 'Inno Setup': '#264b99' };
 const W = 330, BAR_Y = 2, BAR_H = 10, GAP = 2;
