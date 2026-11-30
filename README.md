@@ -53,6 +53,35 @@ Game mods, scrapers and small web projects. Most of what's here started as "this
 
   <tr>
     <td align="center" valign="top">
+      <a href="https://github.com/ericfox5/division-3-football-mod"><img src="assets/division-3-football-mod.jpg" width="300" alt="Salisbury players at the midfield logo in D3 Football"></a><br>
+      <a href="https://github.com/ericfox5/division-3-football-mod"><b>division-3-football-mod</b></a>
+    </td>
+    <td valign="top">
+      <b>NCAA Football 14 turned into D3 Football.</b> One installer copies your own NCAA Football 14 (PS3), with or
+      without other mods, and rebuilds the copy as a separate game in RPCS3 with 126 Division III teams: 2026 90-man
+      rosters and coaches, uniforms with conference patches, painted home fields, D3 conferences, polls, menus and
+      loading screens. Your NCAA Football 14 install is not changed.<br><br>
+      <a href="https://github.com/ericfox5/division-3-football-mod/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/division-3-football-mod?label=release&color=145a33"></a>
+      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/division-3-football-mod?color=145a33">
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/ericfox5/division-2-football-mod"><img src="assets/division-2-football-mod.jpg" width="300" alt="In-game screenshot of D2 Football"></a><br>
+      <a href="https://github.com/ericfox5/division-2-football-mod"><b>division-2-football-mod</b></a>
+    </td>
+    <td valign="top">
+      <b>The same for Division II: D2 Football.</b> 126 teams from all 16 Division II conferences, with 2026 rosters,
+      uniforms, fields and menus, built with the same tools as D3 Football. It installs as its own game, next to D3
+      Football if you like.<br><br>
+      <a href="https://github.com/ericfox5/division-2-football-mod/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/division-2-football-mod?label=release&color=145a33"></a>
+      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/division-2-football-mod?color=145a33">
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" valign="top">
       <a href="https://github.com/ericfox5/madden25-ps3-draft-patch"><img src="assets/madden25-ps3-draft-patch.jpg" width="300" alt="Madden NFL 25 draft board: Eli Gillman, HB, Montana, with his headshot"></a><br>
       <a href="https://github.com/ericfox5/madden25-ps3-draft-patch"><b>madden25-ps3-draft-patch</b></a><br>
       <img src="assets/lang-madden25-ps3-draft-patch.svg" width="300" alt="TypeScript 97.9%, JavaScript 2.1%">
