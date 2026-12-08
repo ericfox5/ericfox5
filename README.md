@@ -30,6 +30,7 @@ Game mods, scrapers and small web projects. Most of what's here started as "this
       <a href="https://fcs-mod.online">fcs-mod.online</a> follows along with scores, standings, rosters, stats,
       recruiting and news, and has its own play-by-play game sim. Fan project, not affiliated with EA.<br><br>
       <a href="https://github.com/ericfox5/fcs-mod-companion/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/fcs-mod-companion?label=release&color=145a33"></a>
+      <a href="https://github.com/ericfox5/fcs-mod-companion/releases"><img alt="Installs" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Ffcs-mod-companion.json"></a>
       <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/fcs-mod-companion?color=145a33">
       <img alt="Stars" src="https://img.shields.io/github/stars/ericfox5/fcs-mod-companion?style=flat&color=145a33">
     </td>
@@ -47,6 +48,7 @@ Game mods, scrapers and small web projects. Most of what's here started as "this
       fields, scorebug colors and 2026 rosters, plus an 8-team franchise and a UFL punt rule for the CPU. Everything
       is generated from your own game files, and your Madden install is not changed.<br><br>
       <a href="https://github.com/ericfox5/madden-25-ps3-UFL-mod/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/madden-25-ps3-UFL-mod?label=release&color=0c2340"></a>
+      <a href="https://github.com/ericfox5/madden-25-ps3-UFL-mod/releases"><img alt="Installs" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Fmadden-25-ps3-UFL-mod.json"></a>
       <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/madden-25-ps3-UFL-mod?color=0c2340">
     </td>
   </tr>
@@ -62,6 +64,7 @@ Game mods, scrapers and small web projects. Most of what's here started as "this
       rosters and coaches, uniforms with conference patches, painted home fields, D3 conferences, polls, menus and
       loading screens. Your NCAA Football 14 install is not changed.<br><br>
       <a href="https://github.com/ericfox5/division-3-football-mod/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/division-3-football-mod?label=release&color=145a33"></a>
+      <a href="https://github.com/ericfox5/division-3-football-mod/releases"><img alt="Installs" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Fdivision-3-football-mod.json"></a>
       <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/division-3-football-mod?color=145a33">
     </td>
   </tr>
@@ -76,6 +79,7 @@ Game mods, scrapers and small web projects. Most of what's here started as "this
       uniforms, fields and menus, built with the same tools as D3 Football. It installs as its own game, next to D3
       Football if you like.<br><br>
       <a href="https://github.com/ericfox5/division-2-football-mod/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/division-2-football-mod?label=release&color=145a33"></a>
+      <a href="https://github.com/ericfox5/division-2-football-mod/releases"><img alt="Installs" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Fdivision-2-football-mod.json"></a>
       <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/division-2-football-mod?color=145a33">
     </td>
   </tr>
@@ -92,6 +96,7 @@ Game mods, scrapers and small web projects. Most of what's here started as "this
       as many free agents, and can add current ESPN headshots as player portraits. Comes with a ready-made 2026
       class built from the FCS mod.<br><br>
       <a href="https://github.com/ericfox5/madden25-ps3-draft-patch/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/madden25-ps3-draft-patch?label=release&color=1f6feb"></a>
+      <a href="https://github.com/ericfox5/madden25-ps3-draft-patch/releases"><img alt="Installs" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Fmadden25-ps3-draft-patch.json"></a>
       <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/madden25-ps3-draft-patch?color=1f6feb">
     </td>
   </tr>
@@ -108,6 +113,7 @@ Game mods, scrapers and small web projects. Most of what's here started as "this
       upload the coins and clothes you earn on the DS to your penguin, take the online poll and download the
       newsletter. It's a patch for your own cartridge dump; the game itself is not included.<br><br>
       <a href="https://github.com/ericfox5/CP-Chilled-DS-Patch/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/CP-Chilled-DS-Patch?label=release&color=1c8fd6"></a>
+      <a href="https://github.com/ericfox5/CP-Chilled-DS-Patch/releases"><img alt="Installs" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2FCP-Chilled-DS-Patch.json"></a>
       <img alt="Stars" src="https://img.shields.io/github/stars/ericfox5/CP-Chilled-DS-Patch?style=flat&color=1c8fd6">
     </td>
   </tr>
@@ -155,4 +161,5 @@ Game mods, scrapers and small web projects. Most of what's here started as "this
 </table>
 
 <sub>The screenshots and logo come from the projects' own repos. Language bars are drawn from GitHub's language counts for each repo
-(<code>node tools/langbars.mjs</code> refreshes them); the badges are live.</sub>
+(<code>node tools/langbars.mjs</code> refreshes them). Install counts add up installer downloads over every release of a mod
+(<code>node tools/installs.mjs</code>, refreshed daily); the other badges are live.</sub>
