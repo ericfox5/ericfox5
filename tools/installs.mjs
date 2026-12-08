@@ -1,5 +1,6 @@
-// Writes one install-count file per mod for the "installs" badges in the README.
-// An install = one download of the mod's installer, added up over every release. Data files, checksum files and
+// Writes one download-count file per project for the "downloads" badges in the README, plus total.json for the
+// "Total Project Downloads" badge (every public repo of the account that has releases).
+// A download = one download of the project's installer, added up over every release. Data files, checksum files and
 // update-only installers are not counted, so one person installing a five-file release counts once.
 // Run from the repo root:  node tools/installs.mjs      (uses GITHUB_TOKEN if set; the daily workflow sets it)
 import { writeFileSync, mkdirSync } from 'node:fs';
@@ -31,12 +32,31 @@ async function assets(repo) {
   }
 }
 
-mkdirSync('assets/installs', { recursive: true });
-for (const [repo, color] of Object.entries(REPOS)) {
+async function count(repo) {
   const all = await assets(repo);
-  // installers if the mod ships one, otherwise its zip download
+  // installers if the project ships one, otherwise its zip download
   const counted = all.some((a) => isInstaller(a.name)) ? all.filter((a) => isInstaller(a.name)) : all.filter((a) => isZip(a.name));
-  const total = counted.reduce((n, a) => n + a.download_count, 0);
-  writeFileSync(`assets/installs/${repo}.json`, JSON.stringify({ schemaVersion: 1, label: 'installs', message: total.toLocaleString('en-US'), color }) + '\n');
-  console.log(`${repo}: ${total}`);
+  return counted.reduce((n, a) => n + a.download_count, 0);
 }
+
+async function publicRepos() {
+  const out = [];
+  for (let page = 1; ; page++) {
+    const res = await fetch(`https://api.github.com/users/${OWNER}/repos?type=owner&per_page=100&page=${page}`, { headers });
+    if (!res.ok) throw new Error(`repo list: GitHub answered ${res.status}`);
+    const repos = await res.json();
+    out.push(...repos.filter((r) => !r.private && !r.fork).map((r) => r.name));
+    if (repos.length < 100) return out;
+  }
+}
+
+mkdirSync('assets/installs', { recursive: true });
+let grand = 0;
+for (const repo of await publicRepos()) {
+  const total = await count(repo);
+  grand += total;
+  if (total) console.log(`${repo}: ${total}`);
+  if (REPOS[repo]) writeFileSync(`assets/installs/${repo}.json`, JSON.stringify({ schemaVersion: 1, label: 'downloads', message: total.toLocaleString('en-US'), color: REPOS[repo] }) + '\n');
+}
+writeFileSync('assets/installs/total.json', JSON.stringify({ schemaVersion: 1, label: 'Total Project Downloads', message: grand.toLocaleString('en-US'), color: '6f42c1' }) + '\n');
+console.log(`total: ${grand}`);
