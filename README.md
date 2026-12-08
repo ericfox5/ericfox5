@@ -20,6 +20,36 @@
 
   <tr>
     <td align="center" valign="top">
+      <a href="https://github.com/ericfox5/nr2003-controller-revamp"><b>nr2003-controller-revamp</b></a><br>
+      <img src="assets/lang-nr2003-controller-revamp.svg" width="300" alt="PowerShell 56.7%, Inno Setup 40.1%, Batchfile 3.3%">
+    </td>
+    <td valign="top">
+      <b>Modern controller feel for NASCAR Racing 2003.</b> A smooth analog free-look camera, rumble when you
+      hit something or get loose, and controller buttons mapped to menu and pit keys. It also fixes two championship
+      quirks: a driver can't be drawn into one race twice, and a driver's paint schemes share one standings line. One
+      installer, and <code>NR2003.exe</code> is never modified.<br><br>
+      <a href="https://github.com/ericfox5/nr2003-controller-revamp/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/nr2003-controller-revamp?label=release&color=c8102e"></a>
+      <a href="https://github.com/ericfox5/nr2003-controller-revamp/releases/latest"><img alt="Installer downloads" src="https://img.shields.io/github/downloads/ericfox5/nr2003-controller-revamp/total?label=installer%20downloads&color=c8102e"></a>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/ericfox5/division-2-football-mod"><img src="assets/division-2-football-mod.jpg" width="300" alt="In-game screenshot of D2 Football"></a><br>
+      <a href="https://github.com/ericfox5/division-2-football-mod"><b>division-2-football-mod</b></a>
+    </td>
+    <td valign="top">
+      <b>The same for Division II: D2 Football.</b> 126 teams from all 16 Division II conferences, with 2026 rosters,
+      uniforms, fields and menus, built with the same tools as D3 Football. It installs as its own game, next to D3
+      Football if you like.<br><br>
+      <a href="https://github.com/ericfox5/division-2-football-mod/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/division-2-football-mod?label=release&color=145a33"></a>
+      <a href="https://github.com/ericfox5/division-2-football-mod/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Fdivision-2-football-mod.json"></a>
+      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/division-2-football-mod?color=145a33">
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" valign="top">
       <a href="https://github.com/ericfox5/fcs-mod-companion"><img src="assets/fcs-mod-companion.jpg" width="300" alt="A league page on fcs-mod.online: news story, scores and dynasty members"></a><br>
       <a href="https://github.com/ericfox5/fcs-mod-companion"><b>fcs-mod-companion</b></a><br>
       <img src="assets/lang-fcs-mod-companion.svg" width="300" alt="TypeScript 62.8%, JavaScript 21.1%, HTML 7.0%">
@@ -33,23 +63,6 @@
       <a href="https://github.com/ericfox5/fcs-mod-companion/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Ffcs-mod-companion.json"></a>
       <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/fcs-mod-companion?color=145a33">
       <img alt="Stars" src="https://img.shields.io/github/stars/ericfox5/fcs-mod-companion?style=flat&color=145a33">
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center" valign="top">
-      <a href="https://github.com/ericfox5/madden-25-ps3-UFL-mod"><img src="assets/madden-25-ps3-ufl-mod.jpg" width="300" alt="Orlando Storm and Louisville Kings players on the field in UFL Football"></a><br>
-      <a href="https://github.com/ericfox5/madden-25-ps3-UFL-mod"><b>madden-25-ps3-UFL-mod</b></a><br>
-      <img src="assets/lang-madden-25-ps3-UFL-mod.svg" width="300" alt="Python 100.0%">
-    </td>
-    <td valign="top">
-      <b>Madden NFL 25 turned into UFL Football.</b> One installer copies your own Madden 25 (PS3) and rebuilds the
-      copy as a separate game in RPCS3 with the eight 2026 UFL teams: names, logos, 3D team-select logos, uniforms,
-      fields, scorebug colors and 2026 rosters, plus an 8-team franchise and a UFL punt rule for the CPU. Everything
-      is generated from your own game files, and your Madden install is not changed.<br><br>
-      <a href="https://github.com/ericfox5/madden-25-ps3-UFL-mod/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/madden-25-ps3-UFL-mod?label=release&color=0c2340"></a>
-      <a href="https://github.com/ericfox5/madden-25-ps3-UFL-mod/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Fmadden-25-ps3-UFL-mod.json"></a>
-      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/madden-25-ps3-UFL-mod?color=0c2340">
     </td>
   </tr>
 
@@ -71,16 +84,14 @@
 
   <tr>
     <td align="center" valign="top">
-      <a href="https://github.com/ericfox5/division-2-football-mod"><img src="assets/division-2-football-mod.jpg" width="300" alt="In-game screenshot of D2 Football"></a><br>
-      <a href="https://github.com/ericfox5/division-2-football-mod"><b>division-2-football-mod</b></a>
+      <a href="https://github.com/ericfox5/CFBR-roster-patch"><b>CFBR-roster-patch</b></a>
     </td>
     <td valign="top">
-      <b>The same for Division II: D2 Football.</b> 126 teams from all 16 Division II conferences, with 2026 rosters,
-      uniforms, fields and menus, built with the same tools as D3 Football. It installs as its own game, next to D3
-      Football if you like.<br><br>
-      <a href="https://github.com/ericfox5/division-2-football-mod/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/division-2-football-mod?label=release&color=145a33"></a>
-      <a href="https://github.com/ericfox5/division-2-football-mod/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Fdivision-2-football-mod.json"></a>
-      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/division-2-football-mod?color=145a33">
+      <b>2026 FBS rosters for College Football Revamped.</b> One installer puts the PHOENIX26 90-man FBS rosters into NCAA Football 14 with College Football Revamped on
+      RPCS3, along with the patches that allow 90-man rosters and jersey number 0.<br><br>
+      <a href="https://github.com/ericfox5/CFBR-roster-patch/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/CFBR-roster-patch?label=release&color=b3202a"></a>
+      <a href="https://github.com/ericfox5/CFBR-roster-patch/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2FCFBR-roster-patch.json"></a>
+      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/CFBR-roster-patch?color=b3202a">
     </td>
   </tr>
 
@@ -103,6 +114,35 @@
 
   <tr>
     <td align="center" valign="top">
+      <a href="https://github.com/ericfox5/madden25-ps3-2026-roster"><b>madden25-ps3-2026-roster</b></a>
+    </td>
+    <td valign="top">
+      <b>Madden NFL 25 with 2026 rosters.</b> A roster file for Madden NFL 25 on PS3 and RPCS3 with every NFL club's 2026 roster and the free agents.<br><br>
+      <a href="https://github.com/ericfox5/madden25-ps3-2026-roster/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/madden25-ps3-2026-roster?label=release&color=1f6feb"></a>
+      <a href="https://github.com/ericfox5/madden25-ps3-2026-roster/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Fmadden25-ps3-2026-roster.json"></a>
+      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/madden25-ps3-2026-roster?color=1f6feb">
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/ericfox5/madden-25-ps3-UFL-mod"><img src="assets/madden-25-ps3-ufl-mod.jpg" width="300" alt="Orlando Storm and Louisville Kings players on the field in UFL Football"></a><br>
+      <a href="https://github.com/ericfox5/madden-25-ps3-UFL-mod"><b>madden-25-ps3-UFL-mod</b></a><br>
+      <img src="assets/lang-madden-25-ps3-UFL-mod.svg" width="300" alt="Python 100.0%">
+    </td>
+    <td valign="top">
+      <b>Madden NFL 25 turned into UFL Football.</b> One installer copies your own Madden 25 (PS3) and rebuilds the
+      copy as a separate game in RPCS3 with the eight 2026 UFL teams: names, logos, 3D team-select logos, uniforms,
+      fields, scorebug colors and 2026 rosters, plus an 8-team franchise and a UFL punt rule for the CPU. Everything
+      is generated from your own game files, and your Madden install is not changed.<br><br>
+      <a href="https://github.com/ericfox5/madden-25-ps3-UFL-mod/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/madden-25-ps3-UFL-mod?label=release&color=0c2340"></a>
+      <a href="https://github.com/ericfox5/madden-25-ps3-UFL-mod/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Fmadden-25-ps3-UFL-mod.json"></a>
+      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/madden-25-ps3-UFL-mod?color=0c2340">
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" valign="top">
       <a href="https://github.com/ericfox5/CP-Chilled-DS-Patch"><img src="assets/cp-chilled-ds-patch.png" width="200" alt="Club Penguin Chilled logo"></a><br>
       <a href="https://github.com/ericfox5/CP-Chilled-DS-Patch"><b>CP-Chilled-DS-Patch</b></a><br>
       <img src="assets/lang-CP-Chilled-DS-Patch.svg" width="300" alt="Python 94.0%, PowerShell 6.0%">
@@ -120,16 +160,14 @@
 
   <tr>
     <td align="center" valign="top">
-      <a href="https://github.com/ericfox5/nr2003-controller-revamp"><b>nr2003-controller-revamp</b></a><br>
-      <img src="assets/lang-nr2003-controller-revamp.svg" width="300" alt="PowerShell 56.7%, Inno Setup 40.1%, Batchfile 3.3%">
+      <a href="https://github.com/ericfox5/fcs-ps3-patcher"><b>fcs-ps3-patcher</b></a>
     </td>
     <td valign="top">
-      <b>Modern controller feel for NASCAR Racing 2003.</b> A smooth analog free-look camera, rumble when you
-      hit something or get loose, and controller buttons mapped to menu and pit keys. It also fixes two championship
-      quirks: a driver can't be drawn into one race twice, and a driver's paint schemes share one standings line. One
-      installer, and <code>NR2003.exe</code> is never modified.<br><br>
-      <a href="https://github.com/ericfox5/nr2003-controller-revamp/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/nr2003-controller-revamp?label=release&color=c8102e"></a>
-      <a href="https://github.com/ericfox5/nr2003-controller-revamp/releases/latest"><img alt="Installer downloads" src="https://img.shields.io/github/downloads/ericfox5/nr2003-controller-revamp/total?label=installer%20downloads&color=c8102e"></a>
+      <b>The FCS mod on a real PS3.</b> For NCAA Football 14 on a console with HEN or custom firmware: it patches your own <code>EBOOT.BIN</code> and puts the
+      90-man FCS 2026 roster into your roster save.<br><br>
+      <a href="https://github.com/ericfox5/fcs-ps3-patcher/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/fcs-ps3-patcher?label=release&color=145a33"></a>
+      <a href="https://github.com/ericfox5/fcs-ps3-patcher/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Ffcs-ps3-patcher.json"></a>
+      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/fcs-ps3-patcher?color=145a33">
     </td>
   </tr>
 
@@ -162,4 +200,4 @@
 
 <sub>The screenshots and logo come from the projects' own repos. Language bars are drawn from GitHub's language counts for each repo
 (<code>node tools/langbars.mjs</code> refreshes them). Download counts add up installer downloads over every release of a project
-(<code>node tools/installs.mjs</code>, refreshed daily); the other badges are live.</sub>
+(<code>node tools/installs.mjs</code>, refreshed daily, which also keeps the table ordered by downloads); the other badges are live.</sub>
