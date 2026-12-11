@@ -50,6 +50,22 @@
 
   <tr>
     <td align="center" valign="top">
+      <a href="https://github.com/ericfox5/division-3-football-mod"><img src="assets/division-3-football-mod.jpg" width="300" alt="Salisbury players at the midfield logo in D3 Football"></a><br>
+      <a href="https://github.com/ericfox5/division-3-football-mod"><b>division-3-football-mod</b></a>
+    </td>
+    <td valign="top">
+      <b>NCAA Football 14 turned into D3 Football.</b> One installer copies your own NCAA Football 14 (PS3), with or
+      without other mods, and rebuilds the copy as a separate game in RPCS3 with 126 Division III teams: 2026 90-man
+      rosters and coaches, uniforms with conference patches, painted home fields, D3 conferences, polls, menus and
+      loading screens. Your NCAA Football 14 install is not changed.<br><br>
+      <a href="https://github.com/ericfox5/division-3-football-mod/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/division-3-football-mod?label=release&color=145a33"></a>
+      <a href="https://github.com/ericfox5/division-3-football-mod/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Fdivision-3-football-mod.json"></a>
+      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/division-3-football-mod?color=145a33">
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" valign="top">
       <a href="https://github.com/ericfox5/fcs-mod-companion"><img src="assets/fcs-mod-companion.jpg" width="300" alt="A league page on fcs-mod.online: news story, scores and dynasty members"></a><br>
       <a href="https://github.com/ericfox5/fcs-mod-companion"><b>fcs-mod-companion</b></a><br>
       <img src="assets/lang-fcs-mod-companion.svg" width="300" alt="TypeScript 62.8%, JavaScript 21.1%, HTML 7.0%">
@@ -63,22 +79,6 @@
       <a href="https://github.com/ericfox5/fcs-mod-companion/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Ffcs-mod-companion.json"></a>
       <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/fcs-mod-companion?color=145a33">
       <img alt="Stars" src="https://img.shields.io/github/stars/ericfox5/fcs-mod-companion?style=flat&color=145a33">
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center" valign="top">
-      <a href="https://github.com/ericfox5/division-3-football-mod"><img src="assets/division-3-football-mod.jpg" width="300" alt="Salisbury players at the midfield logo in D3 Football"></a><br>
-      <a href="https://github.com/ericfox5/division-3-football-mod"><b>division-3-football-mod</b></a>
-    </td>
-    <td valign="top">
-      <b>NCAA Football 14 turned into D3 Football.</b> One installer copies your own NCAA Football 14 (PS3), with or
-      without other mods, and rebuilds the copy as a separate game in RPCS3 with 126 Division III teams: 2026 90-man
-      rosters and coaches, uniforms with conference patches, painted home fields, D3 conferences, polls, menus and
-      loading screens. Your NCAA Football 14 install is not changed.<br><br>
-      <a href="https://github.com/ericfox5/division-3-football-mod/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/division-3-football-mod?label=release&color=145a33"></a>
-      <a href="https://github.com/ericfox5/division-3-football-mod/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Fdivision-3-football-mod.json"></a>
-      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/division-3-football-mod?color=145a33">
     </td>
   </tr>
 
