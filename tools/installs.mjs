@@ -12,6 +12,7 @@ const REPOS = {
   'madden-25-ps3-UFL-mod': '0c2340',
   'division-3-football-mod': '145a33',
   'division-2-football-mod': '145a33',
+  'naia-football-mod': '145a33',
   'madden25-ps3-draft-patch': '1f6feb',
   'CP-Chilled-DS-Patch': '1c8fd6',
   'CFBR-roster-patch': 'b3202a',
