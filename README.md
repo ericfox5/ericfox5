@@ -112,19 +112,6 @@
 
   <tr>
     <td align="center" valign="top">
-      <a href="https://github.com/ericfox5/fcs-ps3-patcher"><b>fcs-ps3-patcher</b></a>
-    </td>
-    <td valign="top">
-      <b>The FCS mod on a real PS3.</b> For NCAA Football 14 on a console with HEN or custom firmware: it patches your own <code>EBOOT.BIN</code> and puts the
-      90-man FCS 2026 roster into your roster save.<br><br>
-      <a href="https://github.com/ericfox5/fcs-ps3-patcher/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/fcs-ps3-patcher?label=release&color=145a33"></a>
-      <a href="https://github.com/ericfox5/fcs-ps3-patcher/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Ffcs-ps3-patcher.json"></a>
-      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/fcs-ps3-patcher?color=145a33">
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center" valign="top">
       <a href="https://github.com/ericfox5/madden25-ps3-draft-patch"><img src="assets/madden25-ps3-draft-patch.jpg" width="300" alt="Madden NFL 25 draft board: Eli Gillman, HB, Montana, with his headshot"></a><br>
       <a href="https://github.com/ericfox5/madden25-ps3-draft-patch"><b>madden25-ps3-draft-patch</b></a><br>
       <img src="assets/lang-madden25-ps3-draft-patch.svg" width="300" alt="TypeScript 97.9%, JavaScript 2.1%">
@@ -137,6 +124,19 @@
       <a href="https://github.com/ericfox5/madden25-ps3-draft-patch/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/madden25-ps3-draft-patch?label=release&color=1f6feb"></a>
       <a href="https://github.com/ericfox5/madden25-ps3-draft-patch/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Fmadden25-ps3-draft-patch.json"></a>
       <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/madden25-ps3-draft-patch?color=1f6feb">
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/ericfox5/fcs-ps3-patcher"><b>fcs-ps3-patcher</b></a>
+    </td>
+    <td valign="top">
+      <b>The FCS mod on a real PS3.</b> For NCAA Football 14 on a console with HEN or custom firmware: it patches your own <code>EBOOT.BIN</code> and puts the
+      90-man FCS 2026 roster into your roster save.<br><br>
+      <a href="https://github.com/ericfox5/fcs-ps3-patcher/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/fcs-ps3-patcher?label=release&color=145a33"></a>
+      <a href="https://github.com/ericfox5/fcs-ps3-patcher/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Ffcs-ps3-patcher.json"></a>
+      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/fcs-ps3-patcher?color=145a33">
     </td>
   </tr>
 
