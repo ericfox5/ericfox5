@@ -35,21 +35,6 @@
 
   <tr>
     <td align="center" valign="top">
-      <a href="https://github.com/ericfox5/division-2-football-mod"><img src="assets/division-2-football-mod.jpg" width="300" alt="In-game screenshot of D2 Football"></a><br>
-      <a href="https://github.com/ericfox5/division-2-football-mod"><b>division-2-football-mod</b></a>
-    </td>
-    <td valign="top">
-      <b>The same for Division II: D2 Football.</b> 126 teams from all 16 Division II conferences, with 2026 rosters,
-      uniforms, fields and menus, built with the same tools as D3 Football. It installs as its own game, next to D3
-      Football if you like.<br><br>
-      <a href="https://github.com/ericfox5/division-2-football-mod/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/division-2-football-mod?label=release&color=145a33"></a>
-      <a href="https://github.com/ericfox5/division-2-football-mod/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Fdivision-2-football-mod.json"></a>
-      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/division-2-football-mod?color=145a33">
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center" valign="top">
       <a href="https://github.com/ericfox5/fcs-mod-companion"><img src="assets/fcs-mod-companion.jpg" width="300" alt="A league page on fcs-mod.online: news story, scores and dynasty members"></a><br>
       <a href="https://github.com/ericfox5/fcs-mod-companion"><b>fcs-mod-companion</b></a><br>
       <img src="assets/lang-fcs-mod-companion.svg" width="300" alt="TypeScript 62.8%, JavaScript 21.1%, HTML 7.0%">
@@ -63,6 +48,21 @@
       <a href="https://github.com/ericfox5/fcs-mod-companion/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Ffcs-mod-companion.json"></a>
       <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/fcs-mod-companion?color=145a33">
       <img alt="Stars" src="https://img.shields.io/github/stars/ericfox5/fcs-mod-companion?style=flat&color=145a33">
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/ericfox5/division-2-football-mod"><img src="assets/division-2-football-mod.jpg" width="300" alt="In-game screenshot of D2 Football"></a><br>
+      <a href="https://github.com/ericfox5/division-2-football-mod"><b>division-2-football-mod</b></a>
+    </td>
+    <td valign="top">
+      <b>The same for Division II: D2 Football.</b> 126 teams from all 16 Division II conferences, with 2026 rosters,
+      uniforms, fields and menus, built with the same tools as D3 Football. It installs as its own game, next to D3
+      Football if you like.<br><br>
+      <a href="https://github.com/ericfox5/division-2-football-mod/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/division-2-football-mod?label=release&color=145a33"></a>
+      <a href="https://github.com/ericfox5/division-2-football-mod/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Fdivision-2-football-mod.json"></a>
+      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/division-2-football-mod?color=145a33">
     </td>
   </tr>
 
