@@ -53,7 +53,7 @@
 
   <tr>
     <td align="center" valign="top">
-      <a href="https://github.com/ericfox5/division-2-football-mod"><img src="assets/division-2-football-mod.jpg" width="300" alt="In-game screenshot of D2 Football"></a><br>
+      <a href="https://github.com/ericfox5/division-2-football-mod"><img src="assets/division-2-football-mod.png" width="200" alt="D2 Football logo"></a><br>
       <a href="https://github.com/ericfox5/division-2-football-mod"><b>division-2-football-mod</b></a>
     </td>
     <td valign="top">
@@ -68,7 +68,7 @@
 
   <tr>
     <td align="center" valign="top">
-      <a href="https://github.com/ericfox5/division-3-football-mod"><img src="assets/division-3-football-mod.jpg" width="300" alt="Salisbury players at the midfield logo in D3 Football"></a><br>
+      <a href="https://github.com/ericfox5/division-3-football-mod"><img src="assets/division-3-football-mod.png" width="200" alt="D3 Football logo"></a><br>
       <a href="https://github.com/ericfox5/division-3-football-mod"><b>division-3-football-mod</b></a>
     </td>
     <td valign="top">
