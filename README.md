@@ -57,7 +57,7 @@
       <a href="https://github.com/ericfox5/division-2-football-mod"><b>division-2-football-mod</b></a>
     </td>
     <td valign="top">
-      <b>The same for Division II: D2 Football.</b> 126 teams from all 16 Division II conferences, with 2026 rosters,
+      <b>The same for Division II: D2 Football.</b> 160 Division II teams, with 2026 rosters,
       uniforms, fields and menus, built with the same tools as D3 Football. It installs as its own game, next to D3
       Football if you like.<br><br>
       <a href="https://github.com/ericfox5/division-2-football-mod/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/division-2-football-mod?label=release&color=145a33"></a>
@@ -73,7 +73,7 @@
     </td>
     <td valign="top">
       <b>NCAA Football 14 turned into D3 Football.</b> One installer copies your own NCAA Football 14 (PS3), with or
-      without other mods, and rebuilds the copy as a separate game in RPCS3 with 126 Division III teams: 2026 90-man
+      without other mods, and rebuilds the copy as a separate game in RPCS3 with 244 Division III teams: 2026 90-man
       rosters and coaches, uniforms with conference patches, painted home fields, D3 conferences, polls, menus and
       loading screens. Your NCAA Football 14 install is not changed.<br><br>
       <a href="https://github.com/ericfox5/division-3-football-mod/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/division-3-football-mod?label=release&color=145a33"></a>
@@ -88,7 +88,7 @@
       <a href="https://github.com/ericfox5/naia-football-mod"><b>naia-football-mod</b></a>
     </td>
     <td valign="top">
-      <b>The same for the NAIA: NAIA Football.</b> 103 NAIA teams in their 2026 conferences, with 2026 rosters and
+      <b>The same for the NAIA: NAIA Football.</b> 138 teams: 103 NAIA teams in their 2026 conferences and 35 junior colleges, with 2026 rosters and
       coaches, uniforms, conference title games, a 12-team playoff and the NAIA National Championship, built with the
       same tools as D3 and D2 Football. It installs as its own game in RPCS3, next to the others if you like.<br><br>
       <a href="https://github.com/ericfox5/naia-football-mod/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/naia-football-mod?label=release&color=145a33"></a>
