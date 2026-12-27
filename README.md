@@ -129,6 +129,18 @@
 
   <tr>
     <td align="center" valign="top">
+      <a href="https://github.com/ericfox5/madden25-ps3-2026-roster"><b>madden25-ps3-2026-roster</b></a>
+    </td>
+    <td valign="top">
+      <b>Madden NFL 25 with 2026 rosters.</b> A roster file for Madden NFL 25 on PS3 and RPCS3 with every NFL club's 2026 roster and the free agents.<br><br>
+      <a href="https://github.com/ericfox5/madden25-ps3-2026-roster/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/madden25-ps3-2026-roster?label=release&color=1f6feb"></a>
+      <a href="https://github.com/ericfox5/madden25-ps3-2026-roster/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Fmadden25-ps3-2026-roster.json"></a>
+      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/madden25-ps3-2026-roster?color=1f6feb">
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" valign="top">
       <a href="https://github.com/ericfox5/fcs-ps3-patcher"><b>fcs-ps3-patcher</b></a>
     </td>
     <td valign="top">
@@ -137,18 +149,6 @@
       <a href="https://github.com/ericfox5/fcs-ps3-patcher/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/fcs-ps3-patcher?label=release&color=145a33"></a>
       <a href="https://github.com/ericfox5/fcs-ps3-patcher/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Ffcs-ps3-patcher.json"></a>
       <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/fcs-ps3-patcher?color=145a33">
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center" valign="top">
-      <a href="https://github.com/ericfox5/madden25-ps3-2026-roster"><b>madden25-ps3-2026-roster</b></a>
-    </td>
-    <td valign="top">
-      <b>Madden NFL 25 with 2026 rosters.</b> A roster file for Madden NFL 25 on PS3 and RPCS3 with every NFL club's 2026 roster and the free agents.<br><br>
-      <a href="https://github.com/ericfox5/madden25-ps3-2026-roster/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/madden25-ps3-2026-roster?label=release&color=1f6feb"></a>
-      <a href="https://github.com/ericfox5/madden25-ps3-2026-roster/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Fmadden25-ps3-2026-roster.json"></a>
-      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/madden25-ps3-2026-roster?color=1f6feb">
     </td>
   </tr>
 
