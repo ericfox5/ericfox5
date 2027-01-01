@@ -53,21 +53,6 @@
 
   <tr>
     <td align="center" valign="top">
-      <a href="https://github.com/ericfox5/division-2-football-mod"><img src="assets/division-2-football-mod.png" width="200" alt="D2 Football logo"></a><br>
-      <a href="https://github.com/ericfox5/division-2-football-mod"><b>division-2-football-mod</b></a>
-    </td>
-    <td valign="top">
-      <b>The same for Division II: D2 Football.</b> 160 Division II teams, with 2026 rosters,
-      uniforms, fields and menus, built with the same tools as D3 Football. It installs as its own game, next to D3
-      Football if you like.<br><br>
-      <a href="https://github.com/ericfox5/division-2-football-mod/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/division-2-football-mod?label=release&color=145a33"></a>
-      <a href="https://github.com/ericfox5/division-2-football-mod/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Fdivision-2-football-mod.json"></a>
-      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/division-2-football-mod?color=145a33">
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center" valign="top">
       <a href="https://github.com/ericfox5/division-3-football-mod"><img src="assets/division-3-football-mod.png" width="200" alt="D3 Football logo"></a><br>
       <a href="https://github.com/ericfox5/division-3-football-mod"><b>division-3-football-mod</b></a>
     </td>
@@ -79,6 +64,21 @@
       <a href="https://github.com/ericfox5/division-3-football-mod/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/division-3-football-mod?label=release&color=145a33"></a>
       <a href="https://github.com/ericfox5/division-3-football-mod/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Fdivision-3-football-mod.json"></a>
       <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/division-3-football-mod?color=145a33">
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/ericfox5/division-2-football-mod"><img src="assets/division-2-football-mod.png" width="200" alt="D2 Football logo"></a><br>
+      <a href="https://github.com/ericfox5/division-2-football-mod"><b>division-2-football-mod</b></a>
+    </td>
+    <td valign="top">
+      <b>The same for Division II: D2 Football.</b> 160 Division II teams, with 2026 rosters,
+      uniforms, fields and menus, built with the same tools as D3 Football. It installs as its own game, next to D3
+      Football if you like.<br><br>
+      <a href="https://github.com/ericfox5/division-2-football-mod/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/division-2-football-mod?label=release&color=145a33"></a>
+      <a href="https://github.com/ericfox5/division-2-football-mod/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Fdivision-2-football-mod.json"></a>
+      <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/division-2-football-mod?color=145a33">
     </td>
   </tr>
 
