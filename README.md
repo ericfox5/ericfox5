@@ -20,21 +20,6 @@
 
   <tr>
     <td align="center" valign="top">
-      <a href="https://github.com/ericfox5/nr2003-controller-revamp"><b>nr2003-controller-revamp</b></a><br>
-      <img src="assets/lang-nr2003-controller-revamp.svg" width="300" alt="PowerShell 56.7%, Inno Setup 40.1%, Batchfile 3.3%">
-    </td>
-    <td valign="top">
-      <b>Modern controller feel for NASCAR Racing 2003.</b> A smooth analog free-look camera, rumble when you
-      hit something or get loose, and controller buttons mapped to menu and pit keys. It also fixes two championship
-      quirks: a driver can't be drawn into one race twice, and a driver's paint schemes share one standings line. One
-      installer, and <code>NR2003.exe</code> is never modified.<br><br>
-      <a href="https://github.com/ericfox5/nr2003-controller-revamp/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/nr2003-controller-revamp?label=release&color=c8102e"></a>
-      <a href="https://github.com/ericfox5/nr2003-controller-revamp/releases/latest"><img alt="Installer downloads" src="https://img.shields.io/github/downloads/ericfox5/nr2003-controller-revamp/total?label=installer%20downloads&color=c8102e"></a>
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center" valign="top">
       <a href="https://github.com/ericfox5/fcs-mod-companion"><img src="assets/fcs-mod-companion.jpg" width="300" alt="A league page on fcs-mod.online: news story, scores and dynasty members"></a><br>
       <a href="https://github.com/ericfox5/fcs-mod-companion"><b>fcs-mod-companion</b></a><br>
       <img src="assets/lang-fcs-mod-companion.svg" width="300" alt="TypeScript 62.8%, JavaScript 21.1%, HTML 7.0%">
@@ -48,6 +33,21 @@
       <a href="https://github.com/ericfox5/fcs-mod-companion/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fericfox5%2Fericfox5%2Fmain%2Fassets%2Finstalls%2Ffcs-mod-companion.json"></a>
       <img alt="Last commit" src="https://img.shields.io/github/last-commit/ericfox5/fcs-mod-companion?color=145a33">
       <img alt="Stars" src="https://img.shields.io/github/stars/ericfox5/fcs-mod-companion?style=flat&color=145a33">
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/ericfox5/nr2003-controller-revamp"><b>nr2003-controller-revamp</b></a><br>
+      <img src="assets/lang-nr2003-controller-revamp.svg" width="300" alt="PowerShell 56.7%, Inno Setup 40.1%, Batchfile 3.3%">
+    </td>
+    <td valign="top">
+      <b>Modern controller feel for NASCAR Racing 2003.</b> A smooth analog free-look camera, rumble when you
+      hit something or get loose, and controller buttons mapped to menu and pit keys. It also fixes two championship
+      quirks: a driver can't be drawn into one race twice, and a driver's paint schemes share one standings line. One
+      installer, and <code>NR2003.exe</code> is never modified.<br><br>
+      <a href="https://github.com/ericfox5/nr2003-controller-revamp/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ericfox5/nr2003-controller-revamp?label=release&color=c8102e"></a>
+      <a href="https://github.com/ericfox5/nr2003-controller-revamp/releases/latest"><img alt="Installer downloads" src="https://img.shields.io/github/downloads/ericfox5/nr2003-controller-revamp/total?label=installer%20downloads&color=c8102e"></a>
     </td>
   </tr>
 
